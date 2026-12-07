@@ -37,6 +37,7 @@ TOOLS = [
     ("/periodo-medio-pago-proveedores/", "Calculadora del periodo medio de pago", "PMP", "Método ICAC: ratios de pagadas y pendientes, límite de 60 días, CSV y cuadro de la memoria."),
     ("/intereses-demora-comerciales/", "Intereses de demora (Ley 3/2004)", "Demora", "Tipos del BOE por semestre (BCE + 8) y 40 € por factura, para varias facturas."),
 ]
+NAV_SKIP = set()  # herramientas que no van en el menú superior (sí en tarjetas y pie)
 OTHER = [
     ("/blog/", "Guías: Verifactu, factura electrónica y morosidad"),
     ("/sobre-nosotros/", "Sobre nosotros"),
@@ -84,7 +85,7 @@ def e(s):
 
 
 def header(path):
-    items = "".join('<li><a href="%s"%s>%s</a></li>' % (u, ' aria-current="page"' if u == path else "", e(short)) for (u, _l, short, _d) in TOOLS)
+    items = "".join('<li><a href="%s"%s>%s</a></li>' % (u, ' aria-current="page"' if u == path else "", e(short)) for (u, _l, short, _d) in TOOLS if u not in NAV_SKIP)
     items += '<li><a href="/blog/"%s>Guías</a></li>' % (' aria-current="page"' if path.startswith("/blog/") else "")
     return ('<a class="skip" href="#contenido">Saltar al contenido</a>'
             '<header class="site-head"><div class="wrap">'

@@ -131,3 +131,9 @@
 
 ## Daily run 2026-11-28 (Phase 2, day 5)
 - Published /blog/reserva-de-dominio-ley-morosidad/ (Ley 3/2004 art. 10). RDM constant + REL map. Tests all exit 0.
+
+## GSC query pass (2026-12-07) — build/page_seo1207.py
+- GSC 28 days (to 5 Dec): 0 clicks, 138 impressions, avg pos 63.1. Indexed 7 / Not indexed 1 (Crawled - currently not indexed: /calcular-huella-verifactu/). Sitemap still "Couldn't fetch". Top queries: periodo medio de pago a proveedores 51; calculo interes morosidad operaciones comerciales 17; calcular periodo pago a proveedores 6; calculadora intereses de demora operaciones comerciales 6; calculo periodo medio de cobro 3. Raw: work/seo-audit/gsc-queries-2026-12-07.md.
+- New tools: /periodo-medio-de-cobro/ (page-pmc.js; fórmula Banco de España CB 2024 cuadro 2.25 + sector table 2.25/2.26) and /intereses-demora-subvenciones/ (page-subv.js; art. 37.1/38.2 LGS; rates 2021-2026 from BOE notes + Ley 31/2022 prorrogada; example Orden HAC/310/2026 = 4.648,05 € reproduced exactly). Both in common.TOOLS (cards + footer) but NOT in the header menu (common.NAV_SKIP).
+- PMP page: new sections «Cómo se calcula el plazo medio de pago a proveedores (fórmula PMP)» + Banco de España 2024 sector ratios; 2 FAQ. Intereses page: title «Calculadora de intereses de demora y morosidad comercial» + section «Cálculo del interés de morosidad en operaciones comerciales» + FAQ. B2B page title «Factura electrónica obligatoria: plazos y calendario 2027-28».
+- TODO when LPGE 2026 is approved: update TIPOS in page-subv.js and TIPOS_SUBV in page_seo1207.py (art. 38.2 LGS rate).

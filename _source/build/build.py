@@ -13,6 +13,9 @@ import page_blog as B
 import page_b2b as PB
 import page_b2b_blog as PBB
 import page_blog_2 as PB2
+import page_seo1207 as SEO  # pasada de Search Console 07/12/2026: páginas nuevas y mejoras (modifica PB.PMP/DEM/B2B)
+common.TOOLS.extend(SEO.NEW_TOOLS)
+common.NAV_SKIP.update(u for u, _l, _s, _d in SEO.NEW_TOOLS)
 
 B.POSTS.extend(PBB.POSTS)
 B.POSTS.extend(PB2.POSTS)
@@ -62,12 +65,13 @@ common.ARTICLE_MAP.update({"/": [VAU, XLS, SII], "/generador-qr-verifactu/": [QR
                            QRO: [Q, SIMP, HUEL], SIMP: [QRO, RCE, MOD], HUEL: [REQ, MOD, QRO],
                            XLS: [REQ, G, AUT], RCE: [SIMP, MODU, AUT], TBAI: [SII, FORAL, VAU],
                            RECT: [SIMP, HUEL, TPVB], TPVB: [BARES, REQ, QRO], BARES: [TPVB, SIMP, QRO],
-                           MODU: [AUT, RCE, SII], QREJ: [QRERR, QRO, Q], QRERR: [QREJ, QRO, MOD], ABU: [MOR, REC, TID], C40: [REC, ABU, TID], CAL: [F, E27, DIF], ACE: [MOR, REC, TID], RDM: [MOR, REC, C40]})
+                           MODU: [AUT, RCE, SII], QREJ: [QRERR, QRO, Q], QRERR: [QREJ, QRO, MOD], ABU: [MOR, REC, TID], C40: [REC, ABU, TID], CAL: [F, E27, DIF], ACE: [MOR, REC, TID], RDM: [MOR, REC, C40],
+                           "/periodo-medio-de-cobro/": [PMPG, PMX, MOR], "/intereses-demora-subvenciones/": [DHC, TID, REC]})
 
 PAGES = [("/", HOME), ("/generador-qr-verifactu/", GEN), ("/validar-qr-verifactu/", VAL), ("/calcular-huella-verifactu/", HUEP),
          ("/ejemplo-xml-verifactu/", XMLP),
          ("/factura-electronica-obligatoria/", PB.B2B), ("/periodo-medio-pago-proveedores/", PB.PMP), ("/intereses-demora-comerciales/", PB.DEM),
-         ("/blog/", B.blog_index())]
+         ] + SEO.NEW_PAGES + [("/blog/", B.blog_index())]
 for p in B.POSTS:
     page, url = B.post_page(p)
     PAGES.append((url, page))
