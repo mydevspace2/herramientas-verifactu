@@ -95,7 +95,7 @@ POSTS.append(dict(
 
 <h2 id="ambito">¿A quién se aplican estos plazos?</h2>
 <p>La Ley 3/2004 se aplica a los pagos que son contraprestación de <strong>operaciones comerciales entre empresas</strong>, o entre empresas y la Administración, y a los pagos entre contratistas principales y sus proveedores y subcontratistas (art. 3.1). Para la ley, «empresa» es cualquier persona física o jurídica que actúa en el ejercicio de su actividad económica o profesional independiente (art. 2.a): un autónomo también lo es.</p>
-<p>Quedan fuera las operaciones en las que interviene un <strong>consumidor</strong>, los intereses de cheques, pagarés y letras, las indemnizaciones por daños y las deudas sometidas a un concurso (art. 3.2). Los contratos con la Administración tienen además sus propias reglas en la normativa de contratos del sector público, que no tratamos aquí.</p>
+<p>Hemos desarrollado este punto en <a href="/blog/ambito-ley-morosidad-a-quien-se-aplica/">a quién se aplica la Ley de morosidad</a>. Quedan fuera las operaciones en las que interviene un <strong>consumidor</strong>, los intereses de cheques, pagarés y letras, las indemnizaciones por daños y las deudas sometidas a un concurso (art. 3.2). Los contratos con la Administración tienen además sus propias reglas en la normativa de contratos del sector público, que no tratamos aquí.</p>
 
 <h2 id="plazos">Los plazos del artículo 4, uno a uno</h2>
 <div class="table-wrap"><table>
@@ -1945,6 +1945,70 @@ POSTS.append(dict(
         ("¿Basta un pago parcial para ser propietario?", "No: la propiedad se conserva hasta el pago total del precio."),
         ("¿Puede subrogarse un financiador?", "Sí, quien anticipa, financia o asume la obligación por cuenta del deudor en los términos del artículo 10.2."),
         ("¿Puede el vendedor retener documentación?", "Sí, la que acredite la titularidad de los bienes sobre los que se pactó la reserva."),
+    ],
+    sources=[S.LEY3],
+))
+POSTS.append(dict(
+    slug="ambito-ley-morosidad-a-quien-se-aplica",
+    published="2026-12-08",
+    title="¿A quién se aplica la Ley de morosidad? Ámbito y excepciones",
+    desc="Qué operaciones cubre la Ley 3/2004 (art. 3): empresas, Administración y subcontratistas, y qué queda fuera: consumidores, cheques y concursos.",
+    h1="¿A quién se aplica la Ley de morosidad? Ámbito y excepciones",
+    intro="Antes de reclamar intereses o la compensación por costes de cobro, conviene comprobar si la Ley 3/2004 cubre tu operación. El artículo 3 define el ámbito y sus excepciones.",
+    content="""
+<p class="note"><strong>Respuesta corta:</strong> la Ley 3/2004 se aplica a los pagos por operaciones comerciales entre empresas, entre empresas y la Administración, y entre contratistas principales y sus proveedores y subcontratistas. No se aplica si interviene un consumidor, ni a cheques, pagarés y letras, indemnizaciones por daños o deudas en concurso.</p>
+<p>Esta guía resume los artículos 1 a 3 de la Ley 3/2004, de 29 de diciembre, por la que se establecen medidas de lucha contra la morosidad en las operaciones comerciales, en su texto consolidado del BOE. No es asesoramiento jurídico.</p>
+
+<h2 id="objeto">Qué combate la ley: el objeto del artículo 1</h2>
+<p>El artículo 1 dice que la ley tiene por objeto combatir la morosidad en el pago de deudas dinerarias y el abuso, en perjuicio del acreedor, en la fijación de los plazos de pago. Y lo limita a las <strong>operaciones comerciales que den lugar a la entrega de bienes o a la prestación de servicios</strong> realizadas entre empresas o entre empresas y la Administración. Es decir: la ley no cubre cualquier deuda, sino el precio de ventas y servicios en el ámbito profesional.</p>
+
+<h2 id="empresa">Quién es «empresa» según la ley</h2>
+<p>El artículo 2 define como empresa a <strong>cualquier persona física o jurídica que actúe en el ejercicio de su actividad independiente económica o profesional</strong>. Eso incluye a sociedades, pero también a autónomos y profesionales. Un autónomo que factura a una sociedad, o una sociedad que factura a otra, está dentro; la clave es que actúen en su actividad económica o profesional.</p>
+<p>La misma norma define la <strong>Administración</strong> como los entes, organismos y entidades del sector público, y la <strong>morosidad</strong> como el incumplimiento de los plazos contractuales o legales de pago. También aclara que el plazo de pago se cuenta en <strong>todos los días naturales del año</strong>, y que son nulos los pactos que excluyan del cómputo los periodos vacacionales.</p>
+
+<h2 id="incluidas">Operaciones incluidas (art. 3.1)</h2>
+<p>El artículo 3.1 aplica la ley a todos los pagos efectuados como contraprestación en:</p>
+<ul>
+<li><strong>Operaciones entre empresas</strong>: proveedor y cliente profesionales.</li>
+<li><strong>Operaciones entre empresas y la Administración</strong>, de conformidad con la legislación de contratos del sector público.</li>
+<li><strong>Operaciones entre contratistas principales y sus proveedores y subcontratistas</strong>: el subcontratista también está protegido frente al contratista que lo contrata.</li>
+</ul>
+
+<h2 id="excluidas">Operaciones excluidas (art. 3.2)</h2>
+<p>Quedan fuera del ámbito de aplicación:</p>
+<ol class="steps">
+<li><strong>Operaciones en las que intervengan consumidores.</strong> Si el cliente es un particular que compra para uso personal, la Ley 3/2004 no es la norma que regula su pago.</li>
+<li><strong>Intereses de cheques, pagarés y letras de cambio</strong>, que se rigen por su legislación específica, y los <strong>pagos de indemnizaciones por daños</strong>, incluidos los de entidades aseguradoras.</li>
+<li><strong>Deudas sometidas a procedimientos concursales</strong> incoados contra el deudor, que se rigen por su legislación especial.</li>
+</ol>
+<p>Ten en cuenta que la exclusión de los cheques, pagarés y letras afecta a <em>sus intereses</em>; la factura que dio origen a la operación comercial sigue siendo una operación comercial.</p>
+
+<h2 id="minorista">El comercio minorista: una regla especial</h2>
+<p>La disposición adicional primera establece que, en los pagos a proveedores del comercio regulado por la Ley 7/1996 de Ordenación del Comercio Minorista, se estará en primer lugar a lo dispuesto por el artículo 17 de esa ley, y la Ley 3/2004 se aplica <strong>de forma supletoria</strong>. Si vendes a un comercio minorista, revisa también ese artículo.</p>
+
+<h2 id="ejemplos">Casos prácticos</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Situación</th><th>¿Entra en la ley?</th><th>Por qué</th></tr></thead>
+<tbody>
+<tr><td>Un autónomo diseñador factura a una sociedad</td><td>Sí</td><td>Ambos actúan en su actividad profesional</td></tr>
+<tr><td>Una empresa vende material a un ayuntamiento</td><td>Sí</td><td>Operación con la Administración</td></tr>
+<tr><td>Un subcontratista factura al contratista principal</td><td>Sí</td><td>Art. 3.1: contratistas y subcontratistas</td></tr>
+<tr><td>Un taller repara el coche de un particular</td><td>No</td><td>Interviene un consumidor (art. 3.2.a)</td></tr>
+<tr><td>Una aseguradora paga una indemnización por daños</td><td>No</td><td>Art. 3.2.b</td></tr>
+<tr><td>Deuda de un cliente declarado en concurso</td><td>No</td><td>Art. 3.2.c: rige la ley concursal</td></tr>
+</tbody></table></div>
+
+<h2 id="despues">Si tu operación entra: qué puedes exigir</h2>
+<p>Si tu operación está dentro del ámbito, la mora se produce <strong>automáticamente</strong> por el mero incumplimiento del plazo, sin necesidad de aviso ni intimación (art. 5). Después puedes calcular lo que te deben con la <a href="/intereses-demora-comerciales/">calculadora de intereses de demora</a> (10,40 % en el segundo semestre de 2026) y revisar los plazos máximos en la guía de <a href="/blog/plazos-pago-ley-morosidad/">plazos de la Ley de morosidad</a>. Los costes de cobro se explican en <a href="/blog/40-euros-costes-de-cobro-morosidad/">los 40 € por factura</a>, y el procedimiento en <a href="/blog/reclamar-factura-impagada-intereses/">cómo reclamar una factura impagada</a>.</p>
+<p>Si además eres tú quien paga, mide tu retraso con la <a href="/periodo-medio-pago-proveedores/">calculadora del periodo medio de pago a proveedores</a>.</p>
+""",
+    faq=[
+        ("¿La Ley de morosidad se aplica a autónomos?", "Sí. El artículo 2 considera empresa a cualquier persona física o jurídica que actúe en el ejercicio de su actividad independiente económica o profesional."),
+        ("¿Se aplica si mi cliente es un particular?", "No. Quedan fuera las operaciones comerciales en las que intervengan consumidores (art. 3.2.a)."),
+        ("¿Protege a los subcontratistas?", "Sí. El artículo 3.1 incluye las operaciones entre contratistas principales y sus proveedores y subcontratistas."),
+        ("¿Y si el cliente está en concurso?", "Las deudas sometidas a procedimientos concursales contra el deudor quedan fuera y se rigen por su legislación especial."),
+        ("¿Se aplica a las operaciones con ayuntamientos u organismos públicos?", "Sí: las operaciones entre empresas y la Administración entran en el ámbito, de conformidad con la legislación de contratos del sector público."),
+        ("¿Cómo funciona con el comercio minorista?", "Se aplica primero el artículo 17 de la Ley 7/1996 y la Ley 3/2004 de forma supletoria (disposición adicional primera)."),
     ],
     sources=[S.LEY3],
 ))

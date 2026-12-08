@@ -137,3 +137,6 @@
 - New tools: /periodo-medio-de-cobro/ (page-pmc.js; fórmula Banco de España CB 2024 cuadro 2.25 + sector table 2.25/2.26) and /intereses-demora-subvenciones/ (page-subv.js; art. 37.1/38.2 LGS; rates 2021-2026 from BOE notes + Ley 31/2022 prorrogada; example Orden HAC/310/2026 = 4.648,05 € reproduced exactly). Both in common.TOOLS (cards + footer) but NOT in the header menu (common.NAV_SKIP).
 - PMP page: new sections «Cómo se calcula el plazo medio de pago a proveedores (fórmula PMP)» + Banco de España 2024 sector ratios; 2 FAQ. Intereses page: title «Calculadora de intereses de demora y morosidad comercial» + section «Cálculo del interés de morosidad en operaciones comerciales» + FAQ. B2B page title «Factura electrónica obligatoria: plazos y calendario 2027-28».
 - TODO when LPGE 2026 is approved: update TIPOS in page-subv.js and TIPOS_SUBV in page_seo1207.py (art. 38.2 LGS rate).
+
+## Daily run 2026-12-08 (Phase 2)
+- Published (new topic) /blog/ambito-ley-morosidad-a-quien-se-aplica/ (Ley 3/2004 arts. 1-3, DA 1.ª). AMB constant + REL map; link added in plazos post. Tests all exit 0 (509 static, 143 CSP). BOE RD 1007/2023 last update 25/11/2026 (no change). Playwright env: PLAYWRIGHT_BROWSERS_PATH=.tools/browsers NODE_PATH=.tools/node_modules.
