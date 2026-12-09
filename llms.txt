@@ -57,6 +57,7 @@
 - [Plazo de pago: aceptación de la mercancía y factura resumen](https://mydevspace2.github.io/herramientas-verifactu/blog/plazo-pago-aceptacion-factura-resumen/): Cómo cuenta el plazo de pago de 30 o 60 días cuando hay aceptación de la mercancía o facturas agrupadas, según el art. 4 de la Ley 3/2004, con ejemplos.
 - [Reserva de dominio: proteger el cobro (Ley 3/2004)](https://mydevspace2.github.io/herramientas-verifactu/blog/reserva-de-dominio-ley-morosidad/): Qué es la cláusula de reserva de dominio del art. 10 de la Ley 3/2004, cuándo se pacta, qué puede hacer el vendedor y cómo se subroga un financiador.
 - [¿A quién se aplica la Ley de morosidad? Ámbito y excepciones](https://mydevspace2.github.io/herramientas-verifactu/blog/ambito-ley-morosidad-a-quien-se-aplica/): Qué operaciones cubre la Ley 3/2004 (art. 3): empresas, Administración y subcontratistas, y qué queda fuera: consumidores, cheques y concursos.
+- [Plazos de pago a proveedores del comercio minorista](https://mydevspace2.github.io/herramientas-verifactu/blog/plazos-pago-comercio-minorista-proveedores/): Qué plazos fija el artículo 17 de la Ley 7/1996: 30 días por defecto, 30 y 60 días en alimentación, letra de cambio y avales, e intereses de demora.
 
 ## Web
 

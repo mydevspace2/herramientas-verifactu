@@ -140,3 +140,6 @@
 
 ## Daily run 2026-12-08 (Phase 2)
 - Published (new topic) /blog/ambito-ley-morosidad-a-quien-se-aplica/ (Ley 3/2004 arts. 1-3, DA 1.ª). AMB constant + REL map; link added in plazos post. Tests all exit 0 (509 static, 143 CSP). BOE RD 1007/2023 last update 25/11/2026 (no change). Playwright env: PLAYWRIGHT_BROWSERS_PATH=.tools/browsers NODE_PATH=.tools/node_modules.
+
+## Daily run 2026-12-09 (Phase 2)
+- Published (new topic) /blog/plazos-pago-comercio-minorista-proveedores/ (Ley 7/1996 art. 17, BOE-A-1996-1072; LEY7 source). MIN constant + REL map; link added in ámbito post. Tests all exit 0 (518 static, 143 CSP).

@@ -1984,7 +1984,7 @@ POSTS.append(dict(
 <p>Ten en cuenta que la exclusión de los cheques, pagarés y letras afecta a <em>sus intereses</em>; la factura que dio origen a la operación comercial sigue siendo una operación comercial.</p>
 
 <h2 id="minorista">El comercio minorista: una regla especial</h2>
-<p>La disposición adicional primera establece que, en los pagos a proveedores del comercio regulado por la Ley 7/1996 de Ordenación del Comercio Minorista, se estará en primer lugar a lo dispuesto por el artículo 17 de esa ley, y la Ley 3/2004 se aplica <strong>de forma supletoria</strong>. Si vendes a un comercio minorista, revisa también ese artículo.</p>
+<p>La disposición adicional primera establece que, en los pagos a proveedores del comercio regulado por la Ley 7/1996 de Ordenación del Comercio Minorista, se estará en primer lugar a lo dispuesto por el artículo 17 de esa ley, y la Ley 3/2004 se aplica <strong>de forma supletoria</strong>. Si vendes a un comercio minorista, revisa también ese artículo: lo resumimos en <a href="/blog/plazos-pago-comercio-minorista-proveedores/">plazos de pago a proveedores del comercio minorista</a>.</p>
 
 <h2 id="ejemplos">Casos prácticos</h2>
 <div class="table-wrap"><table>
@@ -2011,4 +2011,74 @@ POSTS.append(dict(
         ("¿Cómo funciona con el comercio minorista?", "Se aplica primero el artículo 17 de la Ley 7/1996 y la Ley 3/2004 de forma supletoria (disposición adicional primera)."),
     ],
     sources=[S.LEY3],
+))
+
+POSTS.append(dict(
+    slug="plazos-pago-comercio-minorista-proveedores",
+    published="2026-12-09",
+    title="Plazos de pago a proveedores del comercio minorista",
+    desc="Qué plazos fija el artículo 17 de la Ley 7/1996: 30 días por defecto, 30 y 60 días en alimentación, letra de cambio y avales, e intereses de demora.",
+    h1="Plazos de pago a proveedores del comercio minorista (Ley 7/1996, art. 17)",
+    intro="Si vendes mercancías a una tienda, el plazo de pago no lo marca solo la Ley de morosidad: la disposición adicional primera de la Ley 3/2004 manda aplicar antes el artículo 17 de la Ley de Ordenación del Comercio Minorista.",
+    content="""
+<p class="note"><strong>Respuesta corta:</strong> a falta de plazo expreso, el comerciante debe pagar antes de 30 días desde la entrega de la mercancía. En alimentación fresca y perecedera el aplazamiento no puede pasar de 30 días, y en el resto de alimentación y gran consumo de 60 días (hasta 90 con compensación económica pactada).</p>
+<p>Esta guía resume el artículo 17 de la Ley 7/1996, de 15 de enero, de Ordenación del Comercio Minorista, en su texto consolidado del BOE (última actualización del texto: 30/03/2022), y su relación con la Ley 3/2004. No es asesoramiento jurídico.</p>
+
+<h2 id="relacion">Cómo encaja con la Ley de morosidad</h2>
+<p>La disposición adicional primera de la Ley 3/2004 establece que, en los pagos a los proveedores del comercio que regula la Ley 7/1996, se estará en primer lugar a lo dispuesto por el artículo 17 de esa ley, y la Ley 3/2004 se aplica de forma supletoria. Para saber si tu operación entra en la ley general, consulta antes <a href="/blog/ambito-ley-morosidad-a-quien-se-aplica/">a quién se aplica la Ley de morosidad</a>.</p>
+
+<h2 id="plazo">El plazo por defecto: 30 días desde la entrega</h2>
+<p>El artículo 17.1 dice que, a falta de plazo expreso, los comerciantes deben pagar el precio de las mercancías que compren <strong>antes de treinta días a partir de la fecha de su entrega</strong>. Para que esa fecha sea comprobable, el artículo 17.2 obliga a documentar en el mismo acto la entrega y la recepción, con mención expresa de su fecha.</p>
+
+<h2 id="factura">Qué debe constar en la factura</h2>
+<ol class="steps">
+<li><strong>El día del calendario en que debe producirse el pago</strong>: el proveedor debe indicarlo en su factura.</li>
+<li><strong>La reserva de dominio</strong>, si afecta a todas o algunas mercancías. Debe responder a un acuerdo documentado con anterioridad a la entrega. Más detalle en la guía sobre la <a href="/blog/reserva-de-dominio-ley-morosidad/">cláusula de reserva de dominio</a>.</li>
+<li><strong>Envío a tiempo</strong>: las facturas deben llegar al comerciante antes de que se cumplan treinta días desde la fecha de entrega y recepción.</li>
+</ol>
+
+<h2 id="alimentacion">Alimentación y gran consumo: límites de aplazamiento</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Tipo de producto</th><th>Aplazamiento máximo (art. 17.3)</th></tr></thead>
+<tbody>
+<tr><td>Alimentación fresca y perecedera</td><td>30 días, en ningún caso más</td></tr>
+<tr><td>Resto de alimentación y gran consumo</td><td>60 días; con pacto expreso y compensaciones económicas equivalentes para el proveedor, hasta un máximo de 90 días</td></tr>
+</tbody></table></div>
+<p>La ley entiende por productos frescos y perecederos los que conservan sus cualidades aptas para comercialización y consumo durante menos de treinta días o que precisan temperatura regulada de comercialización y transporte. Son de gran consumo los fungibles de compra habitual y repetitiva por los consumidores y de alta rotación.</p>
+
+<h2 id="otros">Otros productos: letra de cambio y garantías</h2>
+<p>Para los productos que no son frescos ni de alimentación y gran consumo, el artículo 17.4 prevé lo siguiente cuando se pacte un aplazamiento superior a 60 días desde la entrega y recepción:</p>
+<ul>
+<li>El pago debe instrumentarse en un <strong>documento que lleve aparejada acción cambiaria</strong>, con la fecha de pago de la factura.</li>
+<li>Si el aplazamiento supera los 90 días, el documento será <strong>endosable a la orden</strong>.</li>
+<li>El documento debe emitirse o aceptarse dentro de los 30 días desde la recepción de la mercancía, siempre que la factura haya sido enviada.</li>
+<li>Para aplazamientos superiores a 120 días, el vendedor puede exigir <strong>aval bancario o seguro de crédito o caución</strong>.</li>
+</ul>
+
+<h2 id="intereses">Intereses de demora en el comercio minorista</h2>
+<p>El artículo 17.5 establece que los intereses moratorios se devengan <strong>automáticamente</strong> desde el día siguiente al señalado para el pago o, sin pacto, al que corresponda según el plazo de 30 días. El tipo es el del artículo 7 de la Ley 3/2004, salvo que el contrato fije otro, que en ningún caso podrá ser inferior al interés legal incrementado en un 50 %.</p>
+<p>Ejemplo con el tipo legal del segundo semestre de 2026 (10,40 %): una factura de 2.000 € pagada con 15 días de retraso genera 2.000 x 10,40 % x 15/365 = <strong>8,55 €</strong>. Puedes comprobar tu caso con la <a href="/intereses-demora-comerciales/">calculadora de intereses de demora</a>. Además puede corresponder la compensación de 40 euros por costes de cobro (<a href="/blog/40-euros-costes-de-cobro-morosidad/">cómo funciona</a>).</p>
+<p>El artículo 17.6 aclara que, en los bienes consumibles, la fecha de entrega es aquella en la que efectivamente se haya producido, aunque el título inicial fuese distinto de la compraventa, si finalmente el receptor adquiere la mercancía.</p>
+
+<h2 id="resumen">Resumen rápido</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Situación</th><th>Regla</th></tr></thead>
+<tbody>
+<tr><td>Sin plazo pactado</td><td>Pago antes de 30 días desde la entrega</td></tr>
+<tr><td>Alimentación fresca</td><td>Máximo 30 días</td></tr>
+<tr><td>Alimentación y gran consumo</td><td>60 días (90 con compensación)</td></tr>
+<tr><td>Otros, más de 60 días</td><td>Documento con acción cambiaria</td></tr>
+<tr><td>Más de 120 días</td><td>Puedes exigir aval o seguro de caución</td></tr>
+</tbody></table></div>
+<p>Para el plazo general entre empresas, consulta la guía de <a href="/blog/plazos-pago-ley-morosidad/">plazos de pago de la Ley de morosidad</a>.</p>
+""",
+    faq=[
+        ("¿Qué plazo de pago hay si no se pacta nada con una tienda?", "Antes de treinta días desde la entrega de la mercancía (art. 17.1 de la Ley 7/1996)."),
+        ("¿Cuánto puede aplazarse el pago de productos frescos?", "Como máximo 30 días, en ningún caso más (art. 17.3)."),
+        ("¿Y el resto de alimentación y gran consumo?", "Hasta 60 días; con pacto expreso y compensaciones económicas equivalentes para el proveedor, hasta un máximo de 90 días."),
+        ("¿Cuándo hace falta una letra de cambio?", "En productos que no son de alimentación ni de gran consumo, cuando el aplazamiento pactado supera los 60 días (art. 17.4)."),
+        ("¿Se pagan intereses por retraso?", "Sí, se devengan automáticamente desde el día siguiente al señalado para el pago, al tipo del artículo 7 de la Ley 3/2004 salvo pacto de otro tipo, nunca inferior al interés legal más un 50 %."),
+        ("¿Qué debe indicar la factura?", "El día del calendario en que debe producirse el pago y, en su caso, la reserva de dominio. Debe llegar al comerciante antes de 30 días desde la entrega."),
+    ],
+    sources=[S.LEY7, S.LEY3],
 ))

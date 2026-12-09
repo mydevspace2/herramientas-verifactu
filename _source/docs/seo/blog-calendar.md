@@ -40,3 +40,5 @@ Publicar: añadir el dict a `build/page_blog_2.py` (POSTS) y su entrada en `REL`
 | 30 | omitido (sin fuente oficial) | intereses-demora-cuenta-contable | Intereses de demora: cuenta contable y asiento (PGC) | intereses de demora cuenta contable (3 hits) | `/intereses-demora-comerciales/` |
 
 Notas de fuentes por tema: Verifactu → RD 1007/2023 consolidado (BOE-A-2023-24840), RDL 15/2025, Orden HAC/1177/2024, FAQ y especificaciones AEAT; B2B → RD 238/2026 (BOE-A-2026-7295), Orden HAC/1028/2026, calendario AEAT; morosidad → Ley 3/2004 (BOE-A-2004-21830), resoluciones semestrales del Tesoro, ICAC 2016 (BOE-A-2016-1112), Ley 15/2010 DA 3.ª; entidades locales → RD 635/2014 (comprobar en BOE antes de escribir #25). #6 y #30 necesitan comprobar en el BOE el tipo de interés de demora tributario (LPGE) y el PGC antes de dar cifras.
+
+Extra (fuera de calendario) publicado 09/12/2026: plazos-pago-comercio-minorista-proveedores (Ley 7/1996 art. 17).
