@@ -2082,3 +2082,53 @@ POSTS.append(dict(
     ],
     sources=[S.LEY7, S.LEY3],
 ))
+
+POSTS.append(dict(
+    slug="requisitos-exigir-intereses-de-demora",
+    published="2026-12-10",
+    title="Requisitos para cobrar intereses de demora (art. 6)",
+    desc="Qué exige el artículo 6 de la Ley 3/2004 para reclamar intereses: haber cumplido tus obligaciones y no haber cobrado a tiempo. Pagos a plazos.",
+    h1="Requisitos para cobrar intereses de demora (Ley 3/2004, art. 6)",
+    intro="Que una factura venza sin pagar no basta por sí solo: el artículo 6 de la Ley 3/2004 fija dos requisitos que deben darse a la vez para exigir los intereses de demora.",
+    content="""
+<p class="note"><strong>Respuesta corta:</strong> el acreedor tiene derecho a intereses cuando concurren simultáneamente dos requisitos: que haya cumplido sus obligaciones contractuales y legales, y que no haya recibido a tiempo la cantidad debida, salvo que el deudor pruebe que no es responsable del retraso.</p>
+<p>Esta guía resume los artículos 5 y 6 de la Ley 3/2004, de 29 de diciembre, en su texto consolidado del BOE. No es asesoramiento jurídico.</p>
+
+<h2 id="mora">La mora es automática (art. 5)</h2>
+<p>El artículo 5 establece que el obligado al pago incurre en mora y debe pagar el interés pactado en el contrato o el fijado por la ley <strong>automáticamente por el mero incumplimiento del pago</strong> en el plazo pactado o legalmente establecido, sin necesidad de aviso de vencimiento ni intimación por parte del acreedor. No hace falta enviar un requerimiento para que los intereses empiecen a correr.</p>
+
+<h2 id="requisitos">Los dos requisitos del artículo 6</h2>
+<ol class="steps">
+<li><strong>Haber cumplido tus obligaciones contractuales y legales.</strong> Entregaste los bienes o prestaste el servicio y cumpliste lo que la ley te exige, por ejemplo emitir y enviar la factura. Revisa los plazos en la guía sobre <a href="/blog/plazo-pago-aceptacion-factura-resumen/">plazo de pago y aceptación de la factura</a>.</li>
+<li><strong>No haber recibido a tiempo la cantidad debida</strong>, a menos que el deudor pueda probar que no es responsable del retraso. La carga de probar la falta de responsabilidad recae en el deudor.</li>
+</ol>
+<p>Los dos deben darse <strong>a la vez</strong> (simultáneamente). Si el acreedor no cumplió lo suyo, la ley no le da derecho a los intereses.</p>
+
+<h2 id="plazos">Pagos a plazos: solo sobre lo vencido</h2>
+<p>El artículo 6 añade que, si las partes pactaron calendarios de pago para abonos a plazos y alguno no se abona en la fecha acordada, los intereses y la compensación de la ley se calculan <strong>únicamente sobre la base de las cantidades vencidas</strong>, no sobre el total del contrato.</p>
+<p>Ejemplo con el tipo legal del segundo semestre de 2026 (10,40 %): un contrato con tres plazos de 1.000 €. Se paga el primero, el segundo llega con 20 días de retraso y el tercero aún no ha vencido. Los intereses se calculan solo sobre el plazo vencido: 1.000 x 10,40 % x 20/365 = <strong>5,70 €</strong>. Puedes comprobar otros casos con la <a href="/intereses-demora-comerciales/">calculadora de intereses de demora</a>.</p>
+
+<h2 id="tipo">Qué interés se aplica</h2>
+<p>Según el artículo 7, el interés es el del contrato y, en defecto de pacto, el tipo legal: el tipo del Banco Central Europeo en su operación principal de financiación más reciente anterior al semestre, más ocho puntos. Un pacto de intereses inferiores puede ser abusivo, como explicamos en <a href="/blog/clausulas-abusivas-plazo-pago-morosidad/">cláusulas abusivas de plazo de pago</a>.</p>
+
+<h2 id="pasos">Qué comprobar antes de reclamar</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Comprobación</th><th>Por qué importa</th></tr></thead>
+<tbody>
+<tr><td>Entrega o servicio realizado</td><td>Primer requisito: haber cumplido tus obligaciones</td></tr>
+<tr><td>Factura emitida y recibida por el cliente</td><td>Es una obligación legal del acreedor</td></tr>
+<tr><td>Fecha de vencimiento superada</td><td>Sin plazo incumplido no hay mora</td></tr>
+<tr><td>Posible causa no imputable al deudor</td><td>Debe probarla él</td></tr>
+<tr><td>Si es a plazos, qué cuotas han vencido</td><td>Los intereses van solo sobre lo vencido</td></tr>
+</tbody></table></div>
+<p>Si todo está en orden, sigue con la guía de <a href="/blog/reclamar-factura-impagada-intereses/">cómo reclamar una factura impagada</a> y recuerda los <a href="/blog/40-euros-costes-de-cobro-morosidad/">40 € de costes de cobro</a>. Antes, confirma que tu caso entra en la ley en <a href="/blog/ambito-ley-morosidad-a-quien-se-aplica/">a quién se aplica la Ley de morosidad</a>.</p>
+""",
+    faq=[
+        ("¿Hay que avisar al deudor para que corran los intereses?", "No. La mora es automática por el mero incumplimiento del plazo, sin aviso ni intimación (art. 5)."),
+        ("¿Qué requisitos exige la ley para cobrar intereses?", "Haber cumplido las obligaciones contractuales y legales, y no haber recibido a tiempo la cantidad debida (art. 6)."),
+        ("¿Puede el deudor evitar los intereses?", "Si prueba que no es responsable del retraso, el acreedor no tiene derecho a ellos."),
+        ("¿Y si el pago es a plazos?", "Los intereses y la compensación se calculan solo sobre las cantidades vencidas."),
+        ("¿Se necesitan los dos requisitos a la vez?", "Sí, el artículo 6 exige que concurran simultáneamente."),
+    ],
+    sources=[S.LEY3],
+))
