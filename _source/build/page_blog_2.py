@@ -2132,3 +2132,50 @@ POSTS.append(dict(
     ],
     sources=[S.LEY3],
 ))
+
+POSTS.append(dict(
+    slug="dias-naturales-plazo-pago-vacaciones-morosidad",
+    published="2026-12-11",
+    title="Plazo de pago: días naturales y pactos de vacaciones",
+    desc="La Ley 3/2004 cuenta el plazo de pago en días naturales y anula los pactos que excluyen periodos de vacaciones. Qué dice y cómo contar con ejemplo.",
+    h1="Plazo de pago en días naturales: qué dice la Ley 3/2004 sobre las vacaciones",
+    intro="Un cliente te dice que agosto no cuenta para su plazo de pago. La Ley 3/2004 responde con claridad: el plazo se cuenta en días naturales y ese tipo de pacto es nulo.",
+    content="""
+<p class="note"><strong>Respuesta corta:</strong> según el artículo 2.d de la Ley 3/2004, el plazo de pago se refiere a todos los días naturales del año, y son nulos y se tienen por no puestos los pactos que excluyan del cómputo los periodos considerados vacacionales.</p>
+<p>Esta guía se basa en el texto consolidado de la Ley 3/2004, de 29 de diciembre, en la redacción dada por la Ley 15/2010. No es asesoramiento jurídico.</p>
+
+<h2 id="natural">Qué significa «días naturales»</h2>
+<p>Los días naturales son todos los del calendario: sábados, domingos y festivos incluidos. El artículo 2 define el <strong>plazo de pago</strong> de esta forma, de modo que no se cuentan solo los días hábiles. Si tu factura se acepta el 1 de marzo y el plazo es de 30 días, el pago debe hacerse como máximo el 31 de marzo, aunque haya fines de semana por medio.</p>
+
+<h2 id="vacaciones">Pactos que excluyen vacaciones: nulos</h2>
+<p>A veces un contrato dice que el plazo «no corre en agosto» o durante el cierre vacacional del cliente. El artículo 2.d lo impide: esos pactos son <strong>nulos y se tienen por no puestos</strong>. El plazo corre igualmente y, si se supera, se devengan intereses de demora. Es un ejemplo de lo que la ley considera una <a href="/blog/clausulas-abusivas-plazo-pago-morosidad/">cláusula o práctica abusiva</a> en materia de plazos.</p>
+
+<h2 id="ejemplo">Ejemplo de cómputo</h2>
+<div class="table-wrap"><table>
+<thead><tr><th>Dato</th><th>Valor</th></tr></thead>
+<tbody>
+<tr><td>Fecha de aceptación de la mercancía</td><td>20 de julio</td></tr>
+<tr><td>Plazo de pago</td><td>30 días naturales</td></tr>
+<tr><td>Vencimiento</td><td>19 de agosto (se cuentan los días de agosto)</td></tr>
+<tr><td>Pacto «agosto no cuenta»</td><td>Nulo: no desplaza el vencimiento</td></tr>
+</tbody></table></div>
+<p>Si el cliente paga el 29 de agosto, 10 días tarde, y el tipo aplicable es el legal del segundo semestre de 2026 (10,40 %), el interés sobre 1.000 € es 1.000 x 10,40 % x 10/365 = <strong>2,85 €</strong>, más los <a href="/blog/40-euros-costes-de-cobro-morosidad/">40 € de costes de cobro</a>. Lo puedes comprobar con la <a href="/intereses-demora-comerciales/">calculadora de intereses de demora</a>.</p>
+
+<h2 id="contratos">Contratos anteriores a la ley</h2>
+<p>La disposición transitoria única indica que la ley se aplica a los contratos incluidos en su ámbito celebrados con posterioridad al 8 de agosto de 2002, en cuanto a sus efectos futuros, incluido el tipo de interés del artículo 7. La nulidad de cláusulas por las causas del artículo 9 solo alcanza a contratos celebrados tras la entrada en vigor de la ley.</p>
+
+<h2 id="mediacion">Buenas prácticas y mediación</h2>
+<p>El artículo 11 prevé que las Administraciones promuevan códigos de buenas prácticas comerciales y sistemas de resolución de conflictos mediante mediación y arbitraje, de adscripción voluntaria. Si el desacuerdo persiste, sigue la guía de <a href="/blog/reclamar-factura-impagada-intereses/">cómo reclamar una factura impagada</a>.</p>
+
+<h2 id="otros">Otras guías relacionadas</h2>
+<p>Para los plazos máximos (30 y 60 días) y la aceptación de la factura, consulta <a href="/blog/plazo-pago-aceptacion-factura-resumen/">plazo de pago y aceptación de la factura</a>; para saber si tu operación entra en la norma, <a href="/blog/ambito-ley-morosidad-a-quien-se-aplica/">a quién se aplica la Ley de morosidad</a>.</p>
+""",
+    faq=[
+        ("¿El plazo de pago se cuenta en días hábiles?", "No. El artículo 2.d de la Ley 3/2004 lo refiere a todos los días naturales del año."),
+        ("¿Puede un contrato excluir agosto del plazo de pago?", "No. Los pactos que excluyen del cómputo los periodos vacacionales son nulos y se tienen por no puestos."),
+        ("¿Se aplica la ley a contratos antiguos?", "A los celebrados después del 8 de agosto de 2002, en cuanto a sus efectos futuros; la nulidad del artículo 9 solo a los posteriores a la entrada en vigor de la ley."),
+        ("¿Corren intereses durante las vacaciones del cliente?", "Sí, porque el plazo se cuenta en días naturales y la mora es automática al vencer."),
+        ("¿Qué dice el artículo 11?", "Que las Administraciones promoverán códigos de buenas prácticas y mediación o arbitraje voluntarios."),
+    ],
+    sources=[S.LEY3],
+))

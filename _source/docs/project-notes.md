@@ -143,3 +143,6 @@
 
 ## Daily run 2026-12-09 (Phase 2)
 - Published (new topic) /blog/plazos-pago-comercio-minorista-proveedores/ (Ley 7/1996 art. 17, BOE-A-1996-1072; LEY7 source). MIN constant + REL map; link added in ámbito post. Tests all exit 0 (518 static, 143 CSP).
+
+## Daily run 2026-12-10 (Phase 2)
+- Published (new topic) /blog/requisitos-exigir-intereses-de-demora/ (Ley 3/2004 arts. 5-7; example 1.000 € x 10,40 % x 20/365 = 5,70 €). REQI constant + REL map; AMB links to it. Tests all exit 0 (527 static, 143 CSP, 34 UX). Pushed 664392b. BOE RD 1007/2023 still last update 25/11/2026. Playwright needed `npx playwright install chromium` + `sudo npx playwright install-deps chromium` in .tools after sandbox reset.
